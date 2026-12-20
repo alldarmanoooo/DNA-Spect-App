@@ -1,0 +1,21 @@
+I need an Android software with the following specifications, for demo / training purpose. the software logic and functionality is described in pdf files provided in "Specs & Resources\Docs - Software Detail & Description" directory. read these documents carefully to understand the software logic, features, functionality and also the different UI pages, dialogs and navigation. the UI should be identical to the screenshots provided in "Specs & Resources\Screenshots" directory. do not generate any graphics for the UI, all required graphics (including background, icons, logo, images) are available in the "Specs & Resources\Graphics" directory. DNA logo is available in the "Specs & Resources\DNA Logo" directory, use this logo to the UI design and the logo should be present on the top-left of the screen, in every section and application of the software. the software should support 3 languages: English, Farsi, Chinese (default language is English). use Iran Sans font provided in "Specs & Resources\Iran Sans Font" directory for Farsi text language in UI design. use "Calibri" font for English text in UI design. generate two xml file for Farsi and Chinese language which contains text translation for texts used in the UI. these files are used at software startup based on the selected language (which is saved in the software configuration xml file - described down below) to extract texts content to be displayed in the UI. keep software layers (UI, Logic, Data Access & Store) as independent as possible from one another so any further changes to one layer needs minimum amount of effort and has minimum effect on other layers without breaking the code or software functionality.
+
+* target device display: 7 inch, 1280 x 800 px, HD LCD
+* application UI dimension: 1280 x 800 pixels
+* target android device: topeet 6dq
+* saving measurement data: SQLite database
+* saving user defined settings: SQLite database
+* saving general software configurations into an xml file which contains:
+	** device name: FC-2100 (possible values: DNA-100, F-2100, F-3100, FC-2100, FC-3100, GC2025, default: FC-2100)
+	** cuvette available: Yes (possible values: Yes, No - based on this setting "Measurement method" displays "Pedestal" or "Pedestal, Cuvette" vales in a dropdown in measurement pages of the different applications such as dsDNA, ssDNA, RNA, ...)
+	** simulation mode: True (possible values: True, False. this instructs the application at startup to generates the random values during simulation mode for measurements or displays "No hardware connection" error message when the value is False)
+	** serial number: LAB-DNA02025-IR-260603 (app reads serial number from xml configuration file and displays it in a dialog box when "More" button is clicked from settings>System settings>right most side of "System Status" label.
+
+* android app should always work in simulation mode (for demo - training purpose, it does not show any message on display which indicates it's a simulation application, simulation mode could be turned on or off inside xml configuration file, if simulation mode is turned off the app should displays "No hardware connection" error message)
+* xml configuration file is read at every app startup.
+* do not generate any icon or logo, instead use provided logos for UI design
+* read the provided pdf file to generate each section of UI and the application logic behind it.
+* also all photos extracted from the pdf file so you can design the UI accurately.
+* details are important in UI and the UI should look identical to the screenshots provided.
+* extract the logic behind the UI and the navigation based on the pdf file, screenshots and details provided in this prompt.
+* design the android app for in a manner which further development and modifications require minimum effort.
